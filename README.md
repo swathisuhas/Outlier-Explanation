@@ -6,6 +6,11 @@ Research conducted at **CISPA Helmholtz Center for Information Security**, Saarb
 **Researcher:** Swathi Suhas  
 **Supervisors:** Dr. Siu Lun Chau, Dr. Krikamol Muandet
 
+<p align="center">
+  <img src="illustration.png" width="100%">
+</p>
+
+
 ## Overview
 
 Understanding why a machine learning model identifies an observation as anomalous is essential for building interpretable and trustworthy systems. While existing explainability methods primarily focus on individual data points, explaining anomalies at the **group or distribution level** remains challenging.
